@@ -14,7 +14,9 @@ Developers shall easily integrate a sttk-${major.minor.hotfix}.jar inside their 
 - Build server uses STTK generators to generate asciidoc on build  
   see [Generate example 1](https://github.com/de-jcup/STTK/blob/master/src/test/java/de/jcup/sttk/example/GenerateExample1.java)
 - Build server creates documentation via asciidoc tools like https://asciidoctor.github.io/asciidoctor-gradle-plugin/
-- So developer got always an up-to-date architecural overview over their project 
+- So developer got always **automatically **an **up-to-date documentation**
+  * architecural overview 
+  * threatmodel
 - Security experts/architects do not longer need to write documents from scratch, but discuss with developers changes by output of the STTK generators.
 - Changes/additons are done by developers and or security experts directly in code, so history changes are easy to track by SCMs like GIT 
 - Documentation is always up-to-date and easy to maintain
