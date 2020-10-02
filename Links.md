@@ -21,3 +21,7 @@ Similar approach, also written in Java.
 - VSCode plugin: https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode
 - gradle plugin: https://asciidoctor.org/docs/asciidoctor-gradle-plugin/ and https://asciidoctor.github.io/asciidoctor-gradle-plugin/
 
+# Plantuml
+- Offical page: https://plantuml.com
+- Online try out: https://www.planttext.com/
+
