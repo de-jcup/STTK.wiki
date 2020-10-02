@@ -4,7 +4,12 @@
 
 # Similar approaches
 ## structurizr
-- https://structurizr.com/dsl?src=https://raw.githubusercontent.com/structurizr/dsl/master/examples/big-bank-plc.dsl
+Similar approach, also written in Java.
+- Differences: 
+   * More architecture less security scope, STTK will have threatmodeling and more security relevant aspects in model
+   * STTK shall be able to be integrated inside build without any cloud service
+   * Is commercial: https://structurizr.com/pricing
+- Link: https://structurizr.com/dsl?src=https://raw.githubusercontent.com/structurizr/dsl/master/examples/big-bank-plc.dsl
 
 # Asciidoc
 ## Documentation
