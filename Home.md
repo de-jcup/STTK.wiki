@@ -1,9 +1,10 @@
-Welcome to the STTK wiki!
-
 # About
 Here we got some additional information outside code.
 
-# Aim of this project: provide good agile security threat modeling with least effort
+## Aim of this project
+Provide good agile security threat modeling and software architecture with least effort
+
+# Agile security 
 ## Easy setup in development
 Developers shall easily integrate a sttk-${major.minor.hotfix}.jar inside their sources (e.g. in a own gradle subproject), design and maintain their setup here when developing new features etc. 
 
